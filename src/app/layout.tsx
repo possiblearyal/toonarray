@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Toonarray",
-  description: "Toonarray is a platform to watch the popular animes for",
+  description: "Toonarray is a platform to watch the popular animes for free.",
 };
 
 export default function RootLayout({
